@@ -1,0 +1,5 @@
+com\example\notemanagementsystem\service\NoteService.class
+com\example\notemanagementsystem\controller\NoteController.class
+com\example\notemanagementsystem\repository\NoteRepository.class
+com\example\notemanagementsystem\NoteManagementSystemApplication.class
+com\example\notemanagementsystem\Note.class
